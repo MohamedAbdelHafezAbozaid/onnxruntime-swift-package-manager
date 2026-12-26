@@ -1,5 +1,11 @@
 # Swift Package Manager for ONNX Runtime
 
+> **Unofficial copy.** This is a copy of `microsoft/onnxruntime-swift-package-manager` (MIT), kept because the original
+> repository and its binary download address stopped answering in November 2026. It is not affiliated with or endorsed
+> by Microsoft. Microsoft's history and tags are unchanged; the only change is on the `filu` branch (tag
+> `1.24.2-filu.1`), where `Package.swift` fetches the same 1.24.2 binary archives, with the same checksums, from this
+> repository's release instead of `download.onnxruntime.ai`.
+
 A light-weight repository for providing [Swift Package Manager (SPM)](https://www.swift.org/package-manager/) support for [ONNXRuntime](https://github.com/microsoft/onnxruntime). The ONNX Runtime native package is included as a binary dependency of the SPM package.
 
 
